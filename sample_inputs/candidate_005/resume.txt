@@ -1,0 +1,11 @@
+Priya Nair
+DevOps Engineer
+
+Email: 
+Phone: 9988112233
+
+Skills:
+AWS, Docker
+
+3 years of experience.
+Currently located in Delhi.

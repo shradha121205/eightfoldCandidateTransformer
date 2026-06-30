@@ -1,0 +1,11 @@
+Riya Sharma
+Software Developer
+
+Email: riya.sharma@gmail.com
+Phone: +91 9876543210
+
+Skills:
+Java, Spring Boot
+
+3 years of experience.
+Currently located in Bangalore.

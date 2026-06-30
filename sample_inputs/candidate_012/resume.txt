@@ -1,0 +1,11 @@
+Nisha Reddy
+Backend Engineer
+
+Email: nisha.reddy@gmail.com
+Phone: +91 9000000012
+
+Skills:
+Python, Django
+
+3 years of experience.
+Currently located in Delhi.

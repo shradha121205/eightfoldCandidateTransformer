@@ -1,0 +1,11 @@
+Isha Patel
+Frontend Engineer
+
+Email: isha.patel@gmail.com
+Phone: 9000000015
+
+Skills:
+React, JavaScript, React
+
+3 years of experience.
+Currently located in Chennai.

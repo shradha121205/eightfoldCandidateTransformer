@@ -1,0 +1,11 @@
+Varun Menon
+Data Scientist
+
+Email: varun@gmail.com
+Phone: 9000000020
+
+Skills:
+Python
+
+3 years of experience.
+Currently located in New York.

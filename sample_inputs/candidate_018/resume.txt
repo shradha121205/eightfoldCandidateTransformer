@@ -1,0 +1,11 @@
+Aman Verma
+Software Engineer
+
+Email: aman@gmail.com
+Phone: 9000000099
+
+Skills:
+Java, SQL
+
+3 years of experience.
+Currently located in Chennai.

@@ -1,0 +1,182 @@
+[
+  {
+    "candidate_id": "candidate_001",
+    "sources": [
+      "sample_inputs\\candidate_001\\ats_blob.json",
+      "sample_inputs\\candidate_001\\recruiter_export.csv",
+      "sample_inputs\\candidate_001\\recruiter_notes.txt",
+      "sample_inputs\\candidate_001\\resume.txt"
+    ]
+  },
+  {
+    "candidate_id": "candidate_002",
+    "sources": [
+      "sample_inputs\\candidate_002\\ats_blob.json",
+      "sample_inputs\\candidate_002\\recruiter_export.csv",
+      "sample_inputs\\candidate_002\\recruiter_notes.txt",
+      "sample_inputs\\candidate_002\\resume.txt"
+    ]
+  },
+  {
+    "candidate_id": "candidate_003",
+    "sources": [
+      "sample_inputs\\candidate_003\\ats_blob.json",
+      "sample_inputs\\candidate_003\\recruiter_export.csv",
+      "sample_inputs\\candidate_003\\recruiter_notes.txt",
+      "sample_inputs\\candidate_003\\resume.txt"
+    ]
+  },
+  {
+    "candidate_id": "candidate_004",
+    "sources": [
+      "sample_inputs\\candidate_004\\ats_blob.json",
+      "sample_inputs\\candidate_004\\recruiter_export.csv",
+      "sample_inputs\\candidate_004\\recruiter_notes.txt",
+      "sample_inputs\\candidate_004\\resume.txt"
+    ]
+  },
+  {
+    "candidate_id": "candidate_005",
+    "sources": [
+      "sample_inputs\\candidate_005\\ats_blob.json",
+      "sample_inputs\\candidate_005\\recruiter_export.csv",
+      "sample_inputs\\candidate_005\\recruiter_notes.txt",
+      "sample_inputs\\candidate_005\\resume.txt"
+    ]
+  },
+  {
+    "candidate_id": "candidate_006",
+    "sources": [
+      "sample_inputs\\candidate_006\\ats_blob.json",
+      "sample_inputs\\candidate_006\\recruiter_export.csv",
+      "sample_inputs\\candidate_006\\recruiter_notes.txt",
+      "sample_inputs\\candidate_006\\resume.txt"
+    ]
+  },
+  {
+    "candidate_id": "candidate_007",
+    "sources": [
+      "sample_inputs\\candidate_007\\ats_blob.json",
+      "sample_inputs\\candidate_007\\recruiter_export.csv",
+      "sample_inputs\\candidate_007\\recruiter_notes.txt",
+      "sample_inputs\\candidate_007\\resume.txt"
+    ]
+  },
+  {
+    "candidate_id": "candidate_008",
+    "sources": [
+      "sample_inputs\\candidate_008\\ats_blob.json",
+      "sample_inputs\\candidate_008\\recruiter_export.csv",
+      "sample_inputs\\candidate_008\\recruiter_notes.txt",
+      "sample_inputs\\candidate_008\\resume.txt"
+    ]
+  },
+  {
+    "candidate_id": "candidate_009",
+    "sources": [
+      "sample_inputs\\candidate_009\\ats_blob.json",
+      "sample_inputs\\candidate_009\\recruiter_export.csv",
+      "sample_inputs\\candidate_009\\recruiter_notes.txt",
+      "sample_inputs\\candidate_009\\resume.txt"
+    ]
+  },
+  {
+    "candidate_id": "candidate_010",
+    "sources": [
+      "sample_inputs\\candidate_010\\ats_blob.json",
+      "sample_inputs\\candidate_010\\recruiter_export.csv",
+      "sample_inputs\\candidate_010\\recruiter_notes.txt",
+      "sample_inputs\\candidate_010\\resume.txt"
+    ]
+  },
+  {
+    "candidate_id": "candidate_011",
+    "sources": [
+      "sample_inputs\\candidate_011\\ats_blob.json",
+      "sample_inputs\\candidate_011\\recruiter_export.csv",
+      "sample_inputs\\candidate_011\\recruiter_notes.txt",
+      "sample_inputs\\candidate_011\\resume.txt"
+    ]
+  },
+  {
+    "candidate_id": "candidate_012",
+    "sources": [
+      "sample_inputs\\candidate_012\\ats_blob.json",
+      "sample_inputs\\candidate_012\\recruiter_export.csv",
+      "sample_inputs\\candidate_012\\recruiter_notes.txt",
+      "sample_inputs\\candidate_012\\resume.txt"
+    ]
+  },
+  {
+    "candidate_id": "candidate_013",
+    "sources": [
+      "sample_inputs\\candidate_013\\ats_blob.json",
+      "sample_inputs\\candidate_013\\recruiter_export.csv",
+      "sample_inputs\\candidate_013\\recruiter_notes.txt",
+      "sample_inputs\\candidate_013\\resume.txt"
+    ]
+  },
+  {
+    "candidate_id": "candidate_014",
+    "sources": [
+      "sample_inputs\\candidate_014\\ats_blob.json",
+      "sample_inputs\\candidate_014\\recruiter_export.csv",
+      "sample_inputs\\candidate_014\\recruiter_notes.txt",
+      "sample_inputs\\candidate_014\\resume.txt"
+    ]
+  },
+  {
+    "candidate_id": "candidate_015",
+    "sources": [
+      "sample_inputs\\candidate_015\\ats_blob.json",
+      "sample_inputs\\candidate_015\\recruiter_export.csv",
+      "sample_inputs\\candidate_015\\recruiter_notes.txt",
+      "sample_inputs\\candidate_015\\resume.txt"
+    ]
+  },
+  {
+    "candidate_id": "candidate_016",
+    "sources": [
+      "sample_inputs\\candidate_016\\ats_blob.json",
+      "sample_inputs\\candidate_016\\recruiter_export.csv",
+      "sample_inputs\\candidate_016\\recruiter_notes.txt",
+      "sample_inputs\\candidate_016\\resume.txt"
+    ]
+  },
+  {
+    "candidate_id": "candidate_017",
+    "sources": [
+      "sample_inputs\\candidate_017\\ats_blob.json",
+      "sample_inputs\\candidate_017\\recruiter_export.csv",
+      "sample_inputs\\candidate_017\\recruiter_notes.txt",
+      "sample_inputs\\candidate_017\\resume.txt"
+    ]
+  },
+  {
+    "candidate_id": "candidate_018",
+    "sources": [
+      "sample_inputs\\candidate_018\\ats_blob.json",
+      "sample_inputs\\candidate_018\\recruiter_export.csv",
+      "sample_inputs\\candidate_018\\recruiter_notes.txt",
+      "sample_inputs\\candidate_018\\resume.txt"
+    ]
+  },
+  {
+    "candidate_id": "candidate_019",
+    "sources": [
+      "sample_inputs\\candidate_019\\ats_blob.json",
+      "sample_inputs\\candidate_019\\recruiter_export.csv",
+      "sample_inputs\\candidate_019\\recruiter_notes.txt",
+      "sample_inputs\\candidate_019\\resume.txt"
+    ]
+  },
+  {
+    "candidate_id": "candidate_020",
+    "sources": [
+      "sample_inputs\\candidate_020\\ats_blob.json",
+      "sample_inputs\\candidate_020\\recruiter_export.csv",
+      "sample_inputs\\candidate_020\\recruiter_notes.txt",
+      "sample_inputs\\candidate_020\\resume.txt"
+    ]
+  }
+]

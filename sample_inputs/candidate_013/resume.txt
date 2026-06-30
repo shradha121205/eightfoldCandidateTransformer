@@ -1,0 +1,11 @@
+Pooja Singh
+Data Engineer
+
+Email: pooja@gmail.com
+Phone: 
+
+Skills:
+SQL, Spark
+
+3 years of experience.
+Currently located in Delhi.

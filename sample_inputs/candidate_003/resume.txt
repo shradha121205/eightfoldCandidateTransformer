@@ -1,0 +1,11 @@
+Sneha Rao
+Full Stack Developer
+
+Email: sneha@gmail.com
+Phone: 91234 56789
+
+Skills:
+Java, Java, React, React, Spring Boot
+
+3 years of experience.
+Currently located in Bangalore.

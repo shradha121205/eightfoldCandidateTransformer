@@ -1,0 +1,10 @@
+Karan Gupta
+Frontend Developer
+
+Email: karan@gmail.com
+Phone: +91 9876541230
+
+Skills:
+JS, ReactJS
+
+3 years of experience.
